@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FileFlow AI — Organize Smarter. Find Faster. Store Better.</title>
+<meta name="description" content="FileFlow AI is the intelligent file management platform that automatically categorizes, deduplicates, and organizes your files using cutting-edge AI.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%235f5e5e'/><text y='22' x='6' font-size='18'>🗂</text></svg>">
+<link rel="stylesheet" href="css/lumina.css">
+<link rel="stylesheet" href="css/index.css">
+</head>
+<body data-page="landing">
+
+<!-- Page Loader -->
+<div id="page-loader" class="page-loader">
+  <div class="loader-ring"></div>
+</div>
+
+<!-- Navigation -->
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <div class="logo-mark">FF</div>
+      FileFlow AI
+    </a>
+    <div class="nav-links">
+      <a href="features.html" class="nav-link">Features</a>
+      <a href="about.html"    class="nav-link">About</a>
+      <a href="contact.html"  class="nav-link">Support</a>
+      <a href="#pricing"      class="nav-link">Pricing</a>
+    </div>
+    <div class="nav-actions">
+      <a href="login.html" class="btn btn-ghost">Sign In</a>
+      <a href="login.html?mode=signup" class="btn btn-primary">Get Started Free</a>
+    </div>
+    <div class="nav-hamburger" id="nav-burger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div id="mobile-menu" class="mobile-menu">
+  <a href="features.html" class="mobile-link">Features</a>
+  <a href="about.html"    class="mobile-link">About</a>
+  <a href="contact.html"  class="mobile-link">Support</a>
+  <a href="#pricing"      class="mobile-link">Pricing</a>
+  <div class="mobile-menu-footer">
+    <a href="login.html" class="btn btn-outline w-full">Sign In</a>
+    <a href="login.html?mode=signup" class="btn btn-primary w-full">Get Started Free</a>
+  </div>
+</div>
+
+<!-- ══ HERO ══════════════════════════════════════════════ -->
+<section class="hero section-lg pt-nav" id="hero">
+  <div class="container">
+    <div class="hero-inner">
+      <div class="hero-content anim-fade-up">
+        <div class="section-label">✦ AI-Powered File Intelligence</div>
+        <h1 class="display-xl hero-title">
+          Organize smarter.<br>
+          <span class="hero-title-accent">Find faster.</span><br>
+          Store better.
+        </h1>
+        <p class="body-lg hero-desc">
+          FileFlow AI automatically categorizes your files, detects duplicates, 
+          and surfaces what you need — exactly when you need it. 
+          Stop searching. Start flowing.
+        </p>
+        <div class="hero-actions">
+          <a href="login.html?mode=signup" class="btn btn-primary btn-xl" id="hero-cta">
+            <span>Start for free</span>
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></svg>
+          </a>
+          <a href="dashboard.html" class="btn btn-outline btn-xl">
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m10 8 6 4-6 4V8z"/></svg>
+            View Demo
+          </a>
+        </div>
+        <div class="hero-social-proof">
+          <div class="avatar-stack">
+            <div class="avatar">JK</div><div class="avatar">MR</div>
+            <div class="avatar">SW</div><div class="avatar">+</div>
+          </div>
+          <p class="body-md text-muted"><strong style="color:var(--on-surface)">12,800+</strong> teams already organized</p>
+        </div>
+      </div>
+      <div class="hero-visual anim-fade-left d-300">
+        <div class="hero-card-stack">
+          <div class="hero-card card-glass anim-float" style="--delay:0s">
+            <div class="hero-card-top">
+              <span class="chip chip-tertiary">🤖 AI Scanning</span>
+              <span class="body-md text-muted">3 files</span>
+            </div>
+            <div class="ai-progress-label">
+              <span class="label-sm">Categorizing files…</span>
+              <span class="label-sm text-secondary fw-700">87%</span>
+            </div>
+            <div class="progress-track"><div class="progress-bar" style="width:87%"></div></div>
+          </div>
+          <div class="hero-card card-glass hero-card-2 anim-float" style="--delay:.8s">
+            <div class="flex items-center gap-3">
+              <div class="file-icon-sm">📄</div>
+              <div>
+                <p class="title-md">Q4_Report.pdf</p>
+                <p class="label-sm text-muted">2.4 MB · Documents</p>
+              </div>
+              <span class="chip chip-success" style="margin-left:auto">✓ Organized</span>
+            </div>
+          </div>
+          <div class="hero-card card-glass hero-card-3 anim-float" style="--delay:1.6s">
+            <p class="label-sm text-muted">Storage Saved</p>
+            <p class="display-md" style="color:var(--secondary)">4.2 GB</p>
+            <p class="body-md text-muted">Duplicates removed</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Decorative blob -->
+  <div class="hero-blob"></div>
+</section>
+
+<!-- ══ STATS BAR ══════════════════════════════════════════ -->
+<section class="stats-bar">
+  <div class="container">
+    <div class="stats-row">
+      <div class="stat-item reveal">
+        <span class="stat-num" data-count="12800" data-suffix="+">0</span>
+        <span class="label-md text-muted">Teams</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item reveal d-100">
+        <span class="stat-num" data-count="98" data-suffix="%">0</span>
+        <span class="label-md text-muted">Accuracy</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item reveal d-200">
+        <span class="stat-num" data-count="2.4" data-suffix="B" data-decimal="1">0</span>
+        <span class="label-md text-muted">Files Organized</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item reveal d-300">
+        <span class="stat-num" data-count="65" data-suffix="%">0</span>
+        <span class="label-md text-muted">Time Saved</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FEATURES OVERVIEW ══════════════════════════════════ -->
+<section class="section" id="features">
+  <div class="container">
+    <div class="section-header text-center reveal">
+      <div class="section-label">⚡ Core Capabilities</div>
+      <h2 class="display-md section-title">Everything your files need</h2>
+      <p class="body-lg text-muted" style="max-width:520px;margin:0 auto">
+        FileFlow AI handles the grunt work — so you can focus on what actually matters.
+      </p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card reveal d-100">
+        <div class="feature-icon" style="background:var(--sec-con)">🤖</div>
+        <h3 class="headline-sm">AI Auto-Classification</h3>
+        <p class="body-md text-muted">Files are instantly categorized the moment they're uploaded — with 98% accuracy across 50+ file types.</p>
+        <a href="features.html#classification" class="feature-link">Learn more →</a>
+      </div>
+      <div class="feature-card reveal d-200">
+        <div class="feature-icon" style="background:var(--ter-con)">🔍</div>
+        <h3 class="headline-sm">Duplicate Detection</h3>
+        <p class="body-md text-muted">Our deep-hash comparison and visual similarity engine finds near-identical files that traditional tools miss.</p>
+        <a href="features.html#duplicates" class="feature-link">Learn more →</a>
+      </div>
+      <div class="feature-card reveal d-300">
+        <div class="feature-icon" style="background:var(--primary-con)">⚡</div>
+        <h3 class="headline-sm">Instant Smart Search</h3>
+        <p class="body-md text-muted">Search by content, not just filename. FileFlow understands context, dates, people, and topics.</p>
+        <a href="features.html#search" class="feature-link">Learn more →</a>
+      </div>
+      <div class="feature-card reveal d-100">
+        <div class="feature-icon" style="background:var(--sec-con)">📊</div>
+        <h3 class="headline-sm">Storage Analytics</h3>
+        <p class="body-md text-muted">Beautiful dashboards reveal exactly where your storage goes — broken down by type, size, and age.</p>
+        <a href="features.html#analytics" class="feature-link">Learn more →</a>
+      </div>
+      <div class="feature-card reveal d-200">
+        <div class="feature-icon" style="background:var(--ter-con)">🔒</div>
+        <h3 class="headline-sm">Secure Sharing</h3>
+        <p class="body-md text-muted">Share files with expiring links, password protection, and granular permission controls.</p>
+        <a href="features.html#sharing" class="feature-link">Learn more →</a>
+      </div>
+      <div class="feature-card reveal d-300">
+        <div class="feature-icon" style="background:var(--primary-con)">🔗</div>
+        <h3 class="headline-sm">100+ Integrations</h3>
+        <p class="body-md text-muted">Connect with Google Drive, Dropbox, Slack, Notion, and all the tools your team already loves.</p>
+        <a href="features.html#integrations" class="feature-link">Learn more →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ HOW IT WORKS ═══════════════════════════════════════ -->
+<section class="section how-it-works">
+  <div class="container">
+    <div class="section-header text-center reveal">
+      <div class="section-label">🔄 Workflow</div>
+      <h2 class="display-md">From chaos to clarity in 3 steps</h2>
+    </div>
+    <div class="steps-row">
+      <div class="step reveal d-100">
+        <div class="step-num">01</div>
+        <div class="step-icon">📤</div>
+        <h3 class="headline-sm">Upload Anything</h3>
+        <p class="body-md text-muted">Drag-and-drop, bulk import, or connect your existing cloud. FileFlow accepts any file type — nothing left behind.</p>
+      </div>
+      <div class="step-arrow">→</div>
+      <div class="step reveal d-200">
+        <div class="step-num">02</div>
+        <div class="step-icon">🧠</div>
+        <h3 class="headline-sm">AI Does the Work</h3>
+        <p class="body-md text-muted">Our model scans, classifies, finds duplicates, tags, and organizes — in seconds. Completely automatic.</p>
+      </div>
+      <div class="step-arrow">→</div>
+      <div class="step reveal d-300">
+        <div class="step-num">03</div>
+        <div class="step-icon">✨</div>
+        <h3 class="headline-sm">Find Anything Instantly</h3>
+        <p class="body-md text-muted">Search by name, content, date range, or category. FileFlow surfaces exactly what you need, immediately.</p>
+      </div>
+    </div>
+    <div class="text-center" style="margin-top:var(--sp-12)">
+      <a href="dashboard.html" class="btn btn-primary btn-lg">Try it now →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══ DASHBOARD PREVIEW ══════════════════════════════════ -->
+<section class="section">
+  <div class="container-lg">
+    <div class="preview-row reveal">
+      <div class="preview-content">
+        <div class="section-label">📊 Smart Dashboard</div>
+        <h2 class="display-md" style="margin-top:var(--sp-4)">Your files, beautifully organized</h2>
+        <p class="body-lg text-muted" style="margin-top:var(--sp-4);margin-bottom:var(--sp-6)">
+          Get a real-time view of your entire storage. See what's taking up space, 
+          what's been modified recently, and what the AI flagged for your attention.
+        </p>
+        <ul class="feature-list">
+          <li class="feature-list-item"><span class="fl-icon">✓</span> Real-time storage breakdown by category</li>
+          <li class="feature-list-item"><span class="fl-icon">✓</span> AI activity feed with actionable insights</li>
+          <li class="feature-list-item"><span class="fl-icon">✓</span> One-click duplicate cleaner</li>
+          <li class="feature-list-item"><span class="fl-icon">✓</span> Bulk file operations</li>
+        </ul>
+        <a href="dashboard.html" class="btn btn-secondary btn-lg" style="margin-top:var(--sp-6)">Open Dashboard →</a>
+      </div>
+      <div class="preview-visual anim-float">
+        <div class="dashboard-mockup">
+          <div class="dm-header">
+            <div class="dm-title">Your Files</div>
+            <div class="dm-search"></div>
+          </div>
+          <div class="dm-stats">
+            <div class="dm-stat"><div class="dm-stat-val">2.4 GB</div><div class="dm-stat-label">Used</div></div>
+            <div class="dm-stat"><div class="dm-stat-val">1,284</div><div class="dm-stat-label">Files</div></div>
+            <div class="dm-stat"><div class="dm-stat-val">3</div><div class="dm-stat-label">Duplicates</div></div>
+          </div>
+          <div class="dm-files">
+            <div class="dm-file"><span>📄</span><span>Q4_Report.pdf</span><span class="chip chip-secondary" style="padding:2px 8px;font-size:10px">Doc</span></div>
+            <div class="dm-file"><span>🖼️</span><span>Hero_Image.jpg</span><span class="chip chip-tertiary" style="padding:2px 8px;font-size:10px">Image</span></div>
+            <div class="dm-file"><span>📊</span><span>Budget_2025.xlsx</span><span class="chip chip-secondary" style="padding:2px 8px;font-size:10px">Sheet</span></div>
+            <div class="dm-file"><span>🎬</span><span>Product_Demo.mp4</span><span class="chip chip-primary" style="padding:2px 8px;font-size:10px">Video</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ TESTIMONIALS ════════════════════════════════════════ -->
+<section class="section testimonials-section reveal">
+  <div class="container">
+    <div class="section-header text-center reveal">
+      <div class="section-label">💬 Testimonials</div>
+      <h2 class="display-md">Loved by teams worldwide</h2>
+    </div>
+    <div class="grid-3 testimonials-grid">
+      <div class="testimonial-card reveal d-100">
+        <div class="stars">★★★★★</div>
+        <p class="body-lg testi-quote">"FileFlow saved us 6 hours a week of manual file sorting. The AI classification is scarily accurate."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">SR</div>
+          <div><p class="fw-600">Sarah R.</p><p class="label-sm text-muted">Head of Design, Novo Agency</p></div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal d-200">
+        <div class="stars">★★★★★</div>
+        <p class="body-lg testi-quote">"We discovered 18 GB of duplicate files in our team drive. That's 18 GB back in 10 minutes."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">JM</div>
+          <div><p class="fw-600">James M.</p><p class="label-sm text-muted">CTO, PulseWorks Inc.</p></div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal d-300">
+        <div class="stars">★★★★★</div>
+        <p class="body-lg testi-quote">"The search alone is worth it. I find files in seconds that used to take me 20 minutes to track down."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">AK</div>
+          <div><p class="fw-600">Amara K.</p><p class="label-sm text-muted">Freelance Photographer</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ PRICING ════════════════════════════════════════════ -->
+<section class="section" id="pricing">
+  <div class="container">
+    <div class="section-header text-center reveal">
+      <div class="section-label">💳 Pricing</div>
+      <h2 class="display-md">Simple, transparent pricing</h2>
+      <p class="body-lg text-muted" style="max-width:460px;margin:var(--sp-4) auto 0">
+        No hidden fees. No usage surprises. Cancel anytime.
+      </p>
+    </div>
+    <!-- Toggle -->
+    <div class="pricing-toggle reveal">
+      <span class="toggle-label">Monthly</span>
+      <label class="toggle-switch">
+        <input type="checkbox" id="billing-toggle">
+        <span class="toggle-track"><span class="toggle-thumb"></span></span>
+      </label>
+      <span class="toggle-label">Yearly <span class="chip chip-success" style="padding:2px 8px;font-size:11px">Save 20%</span></span>
+    </div>
+    <div class="pricing-grid">
+      <div class="pricing-card reveal d-100">
+        <div class="pricing-tier">Free</div>
+        <div class="pricing-price"><span class="price-amount" data-monthly="0" data-yearly="0">$0</span><span class="price-period">/mo</span></div>
+        <p class="pricing-desc">Perfect for individuals getting started.</p>
+        <ul class="pricing-features">
+          <li>✓ 5 GB storage</li>
+          <li>✓ Up to 500 files</li>
+          <li>✓ Basic AI classification</li>
+          <li>✓ Duplicate detection</li>
+          <li class="disabled">✗ Smart search</li>
+          <li class="disabled">✗ Team sharing</li>
+        </ul>
+        <a href="login.html?mode=signup&plan=free" class="btn btn-outline w-full">Get Started Free</a>
+      </div>
+      <div class="pricing-card pricing-featured reveal d-200">
+        <div class="pricing-popular">Most Popular</div>
+        <div class="pricing-tier">Pro</div>
+        <div class="pricing-price"><span class="price-amount" data-monthly="12" data-yearly="10">$12</span><span class="price-period">/mo</span></div>
+        <p class="pricing-desc">The full FileFlow experience for professionals.</p>
+        <ul class="pricing-features">
+          <li>✓ 100 GB storage</li>
+          <li>✓ Unlimited files</li>
+          <li>✓ Advanced AI classification</li>
+          <li>✓ Visual duplicate detection</li>
+          <li>✓ Smart content search</li>
+          <li>✓ Secure file sharing</li>
+        </ul>
+        <a href="login.html?mode=signup&plan=pro" class="btn btn-primary w-full">Start Pro Free Trial</a>
+      </div>
+      <div class="pricing-card reveal d-300">
+        <div class="pricing-tier">Team</div>
+        <div class="pricing-price"><span class="price-amount" data-monthly="49" data-yearly="40">$49</span><span class="price-period">/mo</span></div>
+        <p class="pricing-desc">For teams that need collaboration and control.</p>
+        <ul class="pricing-features">
+          <li>✓ 1 TB shared storage</li>
+          <li>✓ Up to 20 members</li>
+          <li>✓ Full AI suite</li>
+          <li>✓ Team permissions</li>
+          <li>✓ Priority support</li>
+          <li>✓ 100+ integrations</li>
+        </ul>
+        <a href="login.html?mode=signup&plan=team" class="btn btn-outline w-full">Start Team Trial</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FAQ ════════════════════════════════════════════════ -->
+<section class="section">
+  <div class="container-sm">
+    <div class="section-header text-center reveal">
+      <div class="section-label">❓ FAQ</div>
+      <h2 class="display-md">Common questions</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item reveal">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          How does the AI classification work?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">Our AI analyzes file content, metadata, extension, and context to assign categories with 98%+ accuracy. The model improves continuously as it processes more files.</div>
+      </div>
+      <div class="faq-item reveal d-100">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Is my data secure?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">Absolutely. All files are encrypted at rest (AES-256) and in transit (TLS 1.3). We're SOC 2 Type II certified and GDPR compliant. Your files are never used to train our AI models.</div>
+      </div>
+      <div class="faq-item reveal d-200">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Can I use FileFlow offline?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">The web interface requires an internet connection, but our desktop app (coming soon) supports offline access and sync when you reconnect.</div>
+      </div>
+      <div class="faq-item reveal d-300">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          What file types do you support?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">FileFlow supports 200+ file types including PDFs, Office documents, images (JPG, PNG, SVG, GIF), videos (MP4, MOV), audio, archives (ZIP, RAR), code files, and design files (Figma, Sketch).</div>
+      </div>
+      <div class="faq-item reveal d-400">
+        <button class="faq-q" onclick="toggleFaq(this)">
+          Can I migrate from another service?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-a">Yes! We support seamless migration from Google Drive, Dropbox, OneDrive, and Box. Import all your files while preserving folder structure and metadata.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CTA ════════════════════════════════════════════════ -->
+<section class="section cta-section">
+  <div class="container">
+    <div class="cta-box reveal">
+      <div class="cta-content">
+        <h2 class="display-md">Ready to take control of your files?</h2>
+        <p class="body-lg" style="opacity:.8;margin-top:var(--sp-4);max-width:500px">
+          Join 12,800+ teams using FileFlow AI to stay organized and save hours every week.
+        </p>
+        <div class="hero-actions" style="margin-top:var(--sp-8)">
+          <a href="login.html?mode=signup" class="btn btn-xl" style="background:var(--s-lowest);color:var(--primary)">Get started free →</a>
+          <a href="contact.html" class="btn btn-xl btn-outline" style="border-color:rgba(255,255,255,.3);color:#fff">Talk to sales</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ FOOTER ════════════════════════════════════════════ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">FileFlow AI</div>
+        <p class="footer-desc">The intelligent file management platform that organizes, deduplicates, and surfaces your files automatically.</p>
+        <div class="social-links" style="margin-top:var(--sp-6)">
+          <a href="#" class="social-link" aria-label="Twitter">𝕏</a>
+          <a href="#" class="social-link" aria-label="LinkedIn">in</a>
+          <a href="#" class="social-link" aria-label="GitHub">⌥</a>
+        </div>
+      </div>
+      <div>
+        <p class="footer-heading">Product</p>
+        <a href="features.html" class="footer-link">Features</a>
+        <a href="#pricing"      class="footer-link">Pricing</a>
+        <a href="dashboard.html"class="footer-link">Dashboard</a>
+        <a href="#"             class="footer-link">Changelog</a>
+      </div>
+      <div>
+        <p class="footer-heading">Company</p>
+        <a href="about.html"   class="footer-link">About Us</a>
+        <a href="contact.html" class="footer-link">Contact</a>
+        <a href="#"            class="footer-link">Blog</a>
+        <a href="#"            class="footer-link">Careers</a>
+      </div>
+      <div>
+        <p class="footer-heading">Legal</p>
+        <a href="#" class="footer-link">Privacy Policy</a>
+        <a href="#" class="footer-link">Terms of Service</a>
+        <a href="#" class="footer-link">Security</a>
+        <a href="#" class="footer-link">GDPR</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 FileFlow AI. All rights reserved.</span>
+      <span style="color:rgba(240,244,244,.4)">Made with ♥ using Lumina Mono</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/app.js"></script>
+<script src="js/index.js"></script>
+</body>
+</html>

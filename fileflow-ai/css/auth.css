@@ -1,0 +1,58 @@
+/* ── AUTH — auth.css ────────────────────────────────────── */
+.auth-layout { display: grid; grid-template-columns: 1fr 1fr; min-height: 100vh; }
+
+/* Brand panel */
+.auth-brand {
+  background: linear-gradient(145deg, var(--inverse-s) 0%, #1d3040 100%);
+  padding: var(--sp-10) var(--sp-10);
+  display: flex; flex-direction: column;
+  position: sticky; top: 0; height: 100vh; overflow: hidden;
+}
+.auth-logo { display: flex; align-items: center; gap: var(--sp-3); font-family: var(--ff-head); font-weight: 800; font-size: 1.25rem; color: #fff; letter-spacing: -.02em; margin-bottom: var(--sp-16); }
+.auth-brand-content { flex: 1; display: flex; flex-direction: column; justify-content: center; }
+.auth-features { display: flex; flex-direction: column; gap: var(--sp-4); margin-top: var(--sp-8); }
+.auth-feature { display: flex; align-items: center; gap: var(--sp-4); font-size: .9375rem; color: rgba(255,255,255,.8); }
+.auth-feature span:first-child { width: 36px; height: 36px; background: rgba(255,255,255,.1); border-radius: var(--r-md); display: flex; align-items: center; justify-content: center; font-size: 1rem; flex-shrink: 0; }
+.auth-testimonial { margin-top: var(--sp-12); padding: var(--sp-5); background: rgba(255,255,255,.07); border-radius: var(--r-lg); border-left: 3px solid rgba(203,230,255,.4); }
+
+/* Form panel */
+.auth-form-panel { background: var(--bg); display: flex; align-items: center; justify-content: center; padding: var(--sp-10); overflow-y: auto; }
+.auth-form-wrap { width: 100%; max-width: 440px; }
+
+/* Tabs */
+.auth-tabs { display: flex; background: var(--s-low); border-radius: var(--r-md); padding: var(--sp-1); margin-bottom: var(--sp-8); }
+.auth-tab { flex: 1; padding: .625rem; border-radius: var(--r-sm); font-size: .9rem; font-weight: 500; color: var(--on-s-var); transition: all var(--t-base); text-align: center; cursor: pointer; }
+.auth-tab.active { background: var(--s-lowest); color: var(--on-surface); font-weight: 600; box-shadow: var(--shadow-sm); }
+
+/* Social buttons */
+.social-btn { gap: var(--sp-2); font-weight: 500; }
+
+/* Divider */
+.auth-divider { display: flex; align-items: center; gap: var(--sp-4); margin: var(--sp-5) 0; }
+.auth-divider::before, .auth-divider::after { content:''; flex:1; height:1px; background: rgba(173,179,180,.25); }
+.auth-divider span { font-size: .8125rem; color: var(--on-s-var); white-space: nowrap; }
+
+/* Password toggle */
+.pass-toggle { position: absolute; right: .75rem; top: 50%; transform: translateY(-50%); color: var(--out-var); font-size: .875rem; padding: var(--sp-1); border-radius: var(--r-xs); transition: color var(--t-fast); }
+.pass-toggle:hover { color: var(--on-surface); }
+
+/* Password strength */
+.password-strength { margin-top: var(--sp-2); }
+.pw-bar { height: 4px; border-radius: var(--r-full); background: var(--s-high); transition: width .4s ease, background .4s ease; width: 0; }
+.pw-label { font-size: .7rem; font-weight: 600; margin-top: var(--sp-1); display: block; }
+
+/* Auth error */
+.auth-error { margin-top: var(--sp-3); color: var(--error); font-size: .8125rem; font-weight: 500; text-align: center; }
+
+/* Footer */
+.auth-footer-link { text-align: center; margin-top: var(--sp-6); font-size: .875rem; color: var(--on-s-var); }
+
+/* Plan chips */
+.plan-chips { display: flex; gap: var(--sp-2); justify-content: center; flex-wrap: wrap; margin-top: var(--sp-5); }
+
+/* Responsive */
+@media (max-width: 900px) {
+  .auth-layout { grid-template-columns: 1fr; }
+  .auth-brand { display: none; }
+  .auth-form-panel { padding: var(--sp-8) var(--sp-6); }
+}
